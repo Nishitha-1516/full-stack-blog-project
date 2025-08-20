@@ -1,0 +1,8 @@
+# Ignore Node.js dependency folders
+backend/node_modules/
+
+# Ignore environment file with secret keys
+backend/.env
+
+# Ignore OS-specific files
+.DS_Store
